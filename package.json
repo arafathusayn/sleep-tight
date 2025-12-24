@@ -1,0 +1,35 @@
+{
+  "name": "sleep-tight",
+  "module": "src/index.ts",
+  "type": "module",
+  "license": "GPL-2.0",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "check": "bun run format:check && bun run lint && tsc --noEmit",
+    "test": "bun test",
+    "test:coverage": "bun test --coverage",
+    "test:mutation": "stryker run"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@stryker-mutator/core": "^9.4.0",
+    "@stryker-mutator/typescript-checker": "^9.4.0",
+    "@types/bun": "latest",
+    "eslint": "^9.39.2",
+    "fast-check": "^4.5.2",
+    "jiti": "^2.6.1",
+    "prettier": "^3.7.4",
+    "safe-regex2": "^5.0.0",
+    "typescript-eslint": "^8.50.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "zod": "^4.2.1"
+  }
+}
